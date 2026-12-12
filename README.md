@@ -51,6 +51,7 @@ I am **Souhardya Dey**, a **B.Tech in Computer Science & Engineering (AI & ML)**
 
 | Project | Description | Tech Stack | Repository |
 | :--- | :--- | :--- | :--- |
+| **VooDo — AI Tech Support Agent** | Autonomous Windows computer-use AI agent that analyzes screen context with vision-language reasoning and dispatches GUI actions to resolve tech issues. | `Python` `HTML` `AI Agents` | [View Repo](https://github.com/SouhardyaDey19/VooDo) |
 | **Banking System Simulation** | Console and database-backed banking simulation handling account creation, deposits, withdrawals, and persistent transaction records. | `Python` `SQLite` | [Repo Placeholder](https://github.com/SouhardyaDey19/YOUR_BANKING_REPO) |
 | **AI / NLP Intelligence System** | Natural language processing pipeline focused on automated text analysis, semantic extraction, and intelligent decision workflows. | `Python` `NLP` `ML` | [Repo Placeholder](https://github.com/SouhardyaDey19/YOUR_AI_NLP_REPO) |
 | **Upcoming AI & LLM Agents** | Experimental AI/ML builds exploring Deep Learning, RAG pipelines, and autonomous LLM agent workflows. | `Python` `LLMs` `AI Agents` | [Upcoming](https://github.com/SouhardyaDey19?tab=repositories) |
